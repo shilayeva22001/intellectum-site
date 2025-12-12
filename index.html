@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Intellectum.kz — Игровая образовательная система</title>
+  <meta name="description" content="Intellectum — игровая образовательная система. Развиваем мышление, эмоции и навыки XXI века через игры." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#" data-link="home">Intellectum<span class="dot">.kz</span></a>
+      <nav class="top-nav" role="navigation" aria-label="Главное меню">
+        <button id="langToggle" aria-label="Переключить язык">РУ / KZ</button>
+        <button class="btn" data-link="catalog">Посмотреть игры</button>
+        <button class="btn btn-ghost" data-link="contacts">Контакты</button>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      </nav>
+    </div>
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <a data-link="home">Главная</a>
+      <a data-link="catalog">Каталог игр</a>
+      <a data-link="method">Методология</a>
+      <a data-link="contacts">Контакты</a>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 data-i18n="hero.title">Через игру — в будущее</h1>
+          <p data-i18n="hero.subtitle">Развивающая образовательная система для детей: когнитивное, социальное и эмоциональное развитие через игру.</p>
+          <div class="hero-ctas">
+            <button class="btn primary" data-link="catalog" data-i18n="hero.cta1">Посмотреть игры</button>
+            <button class="btn" data-link="method" data-i18n="hero.cta2">Узнать больше</button>
+          </div>
+        </div>
+        <div class="hero-media">
+          <!-- placeholder image, замени на реальные фото -->
+          <img src="assets/hero-placeholder.jpg" alt="Дети играют" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Intellectum -->
+    <section id="why" class="section why">
+      <div class="container">
+        <h2 data-i18n="why.title">Почему Intellectum?</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3 data-i18n="why.comprehensive.title">Комплексное развитие</h3>
+            <p data-i18n="why.comprehensive.text">Развиваем мышление, эмоциональный интеллект и навыки командной работы.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why.motivation.title">Мотивация</h3>
+            <p data-i18n="why.motivation.text">Обучение через игру — ребёнок учится быстрее и с удовольствием.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why.practical.title">Практичность</h3>
+            <p data-i18n="why.practical.text">Игры показывают, как применять знания на практике.</p>
+          </article>
+        </div>
+
+        <h3 data-i18n="lifeSkills.title">Карта жизненных навыков</h3>
+        <div class="skills-row" aria-hidden="false">
+          <div class="skill"><span class="icon">🧠</span><span data-i18n="skills.thinking">Критическое мышление</span></div>
+          <div class="skill"><span class="icon">🤝</span><span data-i18n="skills.communication">Коммуникация</span></div>
+          <div class="skill"><span class="icon">🗺️</span><span data-i18n="skills.planning">Планирование</span></div>
+          <div class="skill"><span class="icon">👁️</span><span data-i18n="skills.spatial">Пространственное восприятие</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section id="catalog" class="section catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <h2 data-i18n="catalog.title">Наши продукты</h2>
+          <div class="filters">
+            <select id="filterAge" aria-label="Фильтр по возрасту">
+              <option value="all" data-i18n="filters.age.all">Все возрасты</option>
+              <option value="5+" data-i18n="filters.age.5">5+</option>
+              <option value="8+" data-i18n="filters.age.8">8+</option>
+            </select>
+            <select id="filterType" aria-label="Фильтр по типу">
+              <option value="all" data-i18n="filters.type.all">Все типы</option>
+              <option value="logic" data-i18n="filters.type.logic">Логика</option>
+              <option value="geometry" data-i18n="filters.type.geometry">Геометрия</option>
+              <option value="strategy" data-i18n="filters.type.strategy">Стратегия</option>
+            </select>
+            <button id="clearFilters" class="btn-ghost" data-i18n="filters.clear">Сброс</button>
+          </div>
+        </div>
+
+        <div id="gamesList" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- Methodology -->
+    <section id="method" class="section method">
+      <div class="container">
+        <h2 data-i18n="method.title">Методология и научная основа</h2>
+        <p data-i18n="method.text">Система основана на теориях Пиаже, Выготского и Скиннера. Игры развивают навыки XXI века и социально-эмоциональные умения.</p>
+        <ul class="method-list">
+          <li data-i18n="method.skills.critical">Критическое мышление (Critical Thinking)</li>
+          <li data-i18n="method.skills.coordination">Координация глаз и рук (Hand-eye coordination)</li>
+          <li data-i18n="method.skills.spatial">Пространственное восприятие (Spatial perception)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contacts" class="section contacts">
+      <div class="container">
+        <h2 data-i18n="contacts.title">Контакты и партнёрство</h2>
+        <p data-i18n="contacts.lead">Предложения для школ и образовательных центров — напишите нам.</p>
+        <form id="contactForm" class="contact-form" aria-label="Форма обратной связи">
+          <label>
+            <span data-i18n="form.name">Имя</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span data-i18n="form.email">Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span data-i18n="form.message">Сообщение</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn primary" data-i18n="form.send">Отправить</button>
+        </form>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a> • <a href="#" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Intellectum.kz — Игровая образовательная система</small>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
